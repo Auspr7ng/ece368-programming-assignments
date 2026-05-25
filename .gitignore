@@ -1,0 +1,26 @@
+# Build artifacts
+*.o
+/PA1/pa1
+/PA2/pa2
+/PA3/pa3
+/PA4/pa4
+/PA5/pa5
+
+# Generated test outputs
+*/.test_tmp/
+*/test-out/
+*/test_outputs/
+*/out.bin
+*/out[0-9]
+*.out
+
+# Archives and logs
+*.zip
+grade_log.csv
+csv_explain.txt
+CE_log.txt
+
+# OS/editor metadata
+.DS_Store
+.vscode/
+.idea/
